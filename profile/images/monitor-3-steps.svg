@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-label="搬瓦工库存监控：三步设好补货提醒" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="290" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">搬瓦工库存监控：三步设好补货提醒</text>
+<rect x="24" y="62" width="240" height="118" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="40" y="92" font-size="14" font-weight="700" fill="#0969da">第一步</text>
+<text x="40" y="120" font-size="15" font-weight="700" fill="#1f2328">跑一次，记下现在的库存</text>
+<rect x="40" y="136" width="208" height="28" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="50" y="155" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#1f2328">node stock-check.js</text>
+<path d="M266 121 H272" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M278 121 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="280" y="62" width="240" height="118" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="296" y="92" font-size="14" font-weight="700" fill="#0969da">第二步</text>
+<text x="296" y="120" font-size="15" font-weight="700" fill="#1f2328">填上你自己的通知命令</text>
+<rect x="296" y="136" width="208" height="28" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="306" y="155" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#1f2328">NOTIFY_CMD=...</text>
+<path d="M522 121 H528" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M534 121 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="536" y="62" width="240" height="118" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="552" y="92" font-size="14" font-weight="700" fill="#0969da">第三步</text>
+<text x="552" y="120" font-size="15" font-weight="700" fill="#1f2328">交给定时任务，每半小时一次</text>
+<rect x="552" y="136" width="208" height="28" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="562" y="155" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#1f2328">crontab -e</text>
+<rect x="24" y="202" width="752" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="40" y="228" font-size="14" font-weight="700" fill="#59636e">之后每次运行</text>
+<text x="170" y="228" font-size="14" fill="#1f2328">读购买页</text>
+<text x="330" y="228" font-size="14" fill="#1f2328">和上一次的结果比</text>
+<text x="560" y="228" font-size="14" font-weight="700" fill="#1f2328">缺货变成有货，才执行通知命令</text>
+<path d="M262 223 H312" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M318 223 l-7 -5 v10 z" fill="#59636e"/>
+<path d="M476 223 H542" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M548 223 l-7 -5 v10 z" fill="#59636e"/>
+<text x="40" y="252" font-size="13" fill="#59636e">没有变化就什么都不做，不会重复提醒</text>
+</svg>

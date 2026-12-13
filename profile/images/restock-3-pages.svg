@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 296" width="800" height="296" role="img" aria-label="打开套餐的购买页，三种页面各说明什么" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="296" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">打开套餐的购买页，三种页面各说明什么</text>
+<rect x="24" y="62" width="240" height="214" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="24" y="76" width="4" height="46" fill="#cf222e"/>
+<text x="40" y="96" font-size="18" font-weight="700" fill="#cf222e">缺货</text>
+<text x="40" y="122" font-size="14" font-weight="700" fill="#1f2328">写着 Out of Stock</text>
+<text x="40" y="156" font-size="14" fill="#1f2328">页面只有一句话：</text>
+<text x="40" y="181" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#1f2328">We are currently out of</text>
+<text x="40" y="206" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#1f2328">stock on this plan.</text>
+<line x1="40" y1="232" x2="248" y2="232" stroke="#d1d9e0"/>
+<text x="40" y="257" font-size="14" fill="#59636e">还没补货，过一阵再看</text>
+<rect x="280" y="62" width="240" height="214" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="280" y="76" width="4" height="46" fill="#1a7f37"/>
+<text x="296" y="96" font-size="18" font-weight="700" fill="#1a7f37">有货</text>
+<text x="296" y="122" font-size="14" font-weight="700" fill="#1f2328">能选付款周期和机房</text>
+<text x="296" y="156" font-size="14" fill="#1f2328">页面是配置页：</text>
+<text x="296" y="181" font-size="14" fill="#1f2328">选付款周期、机房，</text>
+<text x="296" y="206" font-size="14" fill="#1f2328">下面有加入购物车的按钮</text>
+<line x1="296" y1="232" x2="504" y2="232" stroke="#d1d9e0"/>
+<text x="296" y="257" font-size="14" fill="#59636e">补货了，可以下单</text>
+<rect x="536" y="62" width="240" height="214" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="536" y="76" width="4" height="46" fill="#9a6700"/>
+<text x="552" y="96" font-size="18" font-weight="700" fill="#9a6700">要邀请码</text>
+<text x="552" y="122" font-size="14" font-weight="700" fill="#1f2328">写着 Invite code required</text>
+<text x="552" y="156" font-size="14" fill="#1f2328">能加入购物车，</text>
+<text x="552" y="181" font-size="14" fill="#1f2328">但结账要填邀请码；</text>
+<text x="552" y="206" font-size="14" fill="#1f2328">限量版里有两款是这样</text>
+<line x1="552" y1="232" x2="760" y2="232" stroke="#d1d9e0"/>
+<text x="552" y="257" font-size="14" fill="#59636e">没有邀请码买不了</text>
+</svg>
